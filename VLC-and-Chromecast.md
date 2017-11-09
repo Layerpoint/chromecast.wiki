@@ -1,7 +1,7 @@
 # **What is Chromecast?**
 Chromecast is a simple yet outstanding video-streaming device found and manufactured by Google which enables the user to attach this device to the HDMI port of their television and enjoy a seaming less video and picture quality. 
 There are a total of three Chromecast models released till date. The very first model was released back in 2013 for the price of $35 and was available for sale in the U.S. market immediately after its launch. The second model was an audio-only model known as the Chromecast audio launched in 2015 and the third and the latest model known as the Chromecast Ultra launched in late 2016 features both high-quality (4K resolution) visuals as well as audio.
-All the models have received an overwhelming response from the public. Over 30 million pieces were sold untill May 2015 and the cast received a humongous 1.5 billion stream requests worldwide. It was also termed as the best-selling streaming device in the United States by the NDP Group in 2014. Get more information about vlc chromecast [layerpoint](https://layerpoint.com/vlc-chromecast/)
+All the models have received an overwhelming response from the public. Over 30 million pieces were sold untill May 2015 and the cast received a humongous 1.5 billion stream requests worldwide. It was also termed as the best-selling streaming device in the United States by the NDP Group in 2014. Get more information about vlc chromecast at [layerpoint](https://layerpoint.com/vlc-chromecast/)
 Features: -
 The Chromecast offers two different methods of streaming content.
 1. The first one is by the use of mobile and web applications that support Chromecast technology (according to google there are over 20000 applications which support this technology)
